@@ -1,0 +1,25 @@
+# Output files
+*.csv
+
+# Saved webpages used for analysis
+*.mhtml
+*.html
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# Python virtual environments
+venv/
+
+# Build artifacts
+dist/
+build/
+*.spec
+
+# OS files
+.DS_Store
+Thumbs.db
